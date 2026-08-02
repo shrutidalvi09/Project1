@@ -17,11 +17,11 @@ To get started with the AI-Powered Mock Interview Platform, follow these steps:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/shrutidalvi09/Ai-mock-Interview.git
+   git clone https://github.com/shrutidalvi09/Al_mock_Interview.git
 
 2. Navigate to the project directory:
    ```bash
-   cd ai-mock-interview
+   cd Al_mock_Interview
 
 3. Install dependencies by running: `npm install` or `yarn install`
 
